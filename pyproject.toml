@@ -1,0 +1,19 @@
+[project]
+name = "gridu-genai-ovovkoboi"
+version = "0.1.0"
+description = "A GenAI-powered platform for generating synthetic data from DDL schemas."
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai",
+    "streamlit",
+    "pandas",
+    "pandas-stubs",
+    "faker",
+    "sqlalchemy",
+    "psycopg2-binary",
+    "python-dotenv",
+    "langfuse",
+    "seaborn",
+    "matplotlib",
+    "pydantic-settings",
+]
